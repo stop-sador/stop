@@ -1,0 +1,162 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ManifestStatus {
+  OPEN
+  SHIPPED
+  CLOSED
+}
+
+enum HoldReason {
+  SHORT
+  SUBSTITUTE
+  NOT_ON_PO
+  CONFIRM // "check" note a lead must confirm
+}
+
+enum LogoMatchType {
+  EXACT
+  NAME_PREFIX
+}
+
+enum PrintJobType {
+  SKID_LABEL
+  BOX_LABEL
+  BOX_CONTINUATION
+}
+
+enum PrintJobStatus {
+  QUEUED
+  CLAIMED
+  PRINTED
+  FAILED
+}
+
+model POManifest {
+  id           String         @id @default(cuid())
+  poNumber     String         @unique // "26-214618"
+  customerName String // "A&W Restaurant #3010"
+  city         String?
+  province     String?
+  salesOrders  String[] // SAP sales order numbers
+  status       ManifestStatus @default(OPEN)
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  skids        POSkid[]
+
+  @@index([customerName, status])
+}
+
+model POSkid {
+  id         String           @id @default(cuid())
+  token      String           @unique // "214618-SKID1"
+  manifestId String
+  manifest   POManifest       @relation(fields: [manifestId], references: [id], onDelete: Cascade)
+  skidNumber Int
+  size       String? // "48x40"
+  weightLb   Float?
+  boxes      StationBox[]
+  ownItems   StationBoxItem[] // OWN CARTON - ON SKID
+  printJobs  PrintJob[]
+
+  @@unique([manifestId, skidNumber])
+}
+
+model StationBox {
+  id        String           @id @default(cuid())
+  token     String           @unique // "214618-B01"
+  skidId    String
+  skid      POSkid           @relation(fields: [skidId], references: [id], onDelete: Cascade)
+  boxNumber Int
+  stockSize String // "S-13300", "S-21031", "S-25347", "S-19871"
+  station   String // one kitchen station per box
+  weightLb  Float? // max 40 lb, enforced at import
+  items     StationBoxItem[]
+  printJobs PrintJob[]
+
+  @@index([skidId])
+}
+
+// A line is either inside a mixed box (boxId) or directly on a skid as
+// OWN CARTON (skidId). Exactly one is set: see prisma/sql/constraints.sql.
+model StationBoxItem {
+  id            String      @id @default(cuid())
+  boxId         String?
+  box           StationBox? @relation(fields: [boxId], references: [id], onDelete: Cascade)
+  skidId        String?
+  skid          POSkid?     @relation(fields: [skidId], references: [id], onDelete: Cascade)
+  lineNo        Int
+  sku           String
+  description   String
+  quantity      Int
+  uom           String      @default("EA")
+  station       String?
+  stationCode   String? // A&W station code, e.g. "K704"
+  sectionNo     Int?
+  mfrPart       String?
+  binLocation   String? // staff only: never return on the public page
+  salesOrder    String?
+  holdReason    HoldReason?
+  holdNote      String?
+  holdClearedAt DateTime?
+  holdClearedBy String?
+
+  @@index([boxId])
+  @@index([skidId])
+  @@index([sku])
+}
+
+model CustomerLogo {
+  id        String        @id @default(cuid())
+  name      String
+  matchType LogoMatchType @default(NAME_PREFIX)
+  prefix    String // "A&W", or the full name for EXACT
+  blobUrl   String
+  createdAt DateTime      @default(now())
+
+  @@unique([matchType, prefix])
+}
+
+model PrinterStation {
+  id          String     @id @default(cuid())
+  name        String     @unique
+  windowsName String // printer name in winspool
+  active      Boolean    @default(true)
+  lastSeenAt  DateTime?
+  printJobs   PrintJob[]
+}
+
+model ShopifyProductCache {
+  sku       String   @id
+  title     String
+  imageUrl  String?
+  handle    String?
+  fetchedAt DateTime @default(now())
+}
+
+model PrintJob {
+  id        String          @id @default(cuid())
+  type      PrintJobType
+  status    PrintJobStatus  @default(QUEUED)
+  skidId    String?
+  skid      POSkid?         @relation(fields: [skidId], references: [id], onDelete: Cascade)
+  boxId     String?
+  box       StationBox?     @relation(fields: [boxId], references: [id], onDelete: Cascade)
+  printerId String?
+  printer   PrinterStation? @relation(fields: [printerId], references: [id])
+  copies    Int             @default(1) // skid labels: 2 (opposite sides)
+  payload   Json
+  attempts  Int             @default(0)
+  lastError String?
+  claimedAt DateTime?
+  printedAt DateTime?
+  createdAt DateTime        @default(now())
+
+  @@index([status, createdAt])
+}

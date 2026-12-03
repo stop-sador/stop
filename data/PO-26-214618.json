@@ -1,0 +1,1268 @@
+{
+ "poNumber": "26-214618",
+ "customerName": "A&W Restaurant #3010",
+ "city": "Swan River",
+ "province": "MB",
+ "salesOrders": [
+  "74043",
+  "74045"
+ ],
+ "skids": [
+  {
+   "token": "214618-SKID1",
+   "skidNumber": 1,
+   "size": "48x40",
+   "own": [
+    {
+     "qty": 3,
+     "section": 1,
+     "stationCode": "D900-1",
+     "sku": "80810684",
+     "mfrPart": "9512",
+     "description": "Globe - 9512 - Slim Container, 23 Gal, Black",
+     "station": "WASTE / RECYCLING CONTAINERS",
+     "bin": "100-11-10-1-02"
+    },
+    {
+     "qty": 1,
+     "section": 2,
+     "stationCode": "K704",
+     "sku": "80811314",
+     "mfrPart": "7010",
+     "description": "Serve Ketchup Pump Round Black",
+     "station": "KETCHUP",
+     "bin": "100-13-09-1-01"
+    },
+    {
+     "qty": 1,
+     "section": 3,
+     "stationCode": "K317",
+     "sku": "80823910",
+     "mfrPart": "55200AN-4",
+     "description": "Nemco - 55200AN-4, Easy Slicer 1/8",
+     "station": "ONION SLICER",
+     "bin": "100-12-16-1-01"
+    },
+    {
+     "qty": 1,
+     "section": 3,
+     "stationCode": "K317",
+     "sku": "80840707",
+     "mfrPart": "55816",
+     "description": "Nemco - 55816, Portable Base For Slicer",
+     "station": "ONION SLICER",
+     "bin": "100-13-09-2-05",
+     "hold": [
+      "CONFIRM",
+      "Slicer base on SO twice (K317 + custom list); A&W wants 1 each - confirm"
+     ]
+    },
+    {
+     "qty": 1,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80840707",
+     "mfrPart": "55816",
+     "description": "Nemco - 55816, Portable Base For Slicer",
+     "station": "BURGER PREP",
+     "bin": "100-13-09-2-05",
+     "hold": [
+      "CONFIRM",
+      "Slicer base on SO twice (K317 + custom list); A&W wants 1 each - confirm"
+     ]
+    },
+    {
+     "qty": 1,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80804809",
+     "mfrPart": "503N",
+     "description": "Vollrath - 503N 1/2\" slice, Onion King, Onion Slicer",
+     "station": "ONION RING PREP",
+     "bin": "100-12-12-1-02"
+    },
+    {
+     "qty": 1,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80801553",
+     "mfrPart": "574963",
+     "description": "Browne - 574963, Mixing Bowl, 13 qt, S/S",
+     "station": "ONION RING PREP",
+     "bin": "100-14-15-3-02"
+    },
+    {
+     "qty": 1,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80810497",
+     "mfrPart": "2170117",
+     "description": "Rubbermaid - 2170117 Waste Basket, Swing Top, 47 L, Black",
+     "station": "MISCELLANEOUS KITCHEN",
+     "bin": "100-11-18-1-02"
+    }
+   ],
+   "boxes": [
+    {
+     "token": "214618-B01",
+     "boxNumber": 1,
+     "weightLb": 5,
+     "items": [
+      {
+       "qty": 1,
+       "section": 2,
+       "stationCode": "K704",
+       "sku": "80829314",
+       "mfrPart": "22192",
+       "description": "Browne 22192 1/9 Size 2.5\" DP Stainless Steel Food Pan 22192",
+       "bin": "100-13-13-2-02"
+      },
+      {
+       "qty": 1,
+       "section": 2,
+       "stationCode": "K704",
+       "sku": "80821456",
+       "mfrPart": "7794",
+       "description": "Serve Canada - Internal Pump",
+       "bin": "100-13-03-3-06"
+      },
+      {
+       "qty": 2,
+       "section": 2,
+       "stationCode": "K704",
+       "sku": "80829808",
+       "mfrPart": "78710",
+       "description": "Vollrath - 78710, Bain Marie 1-1/4 qt, S/S",
+       "bin": "100-29-23-3-01"
+      },
+      {
+       "qty": 4,
+       "section": 2,
+       "stationCode": "K704",
+       "sku": "80829315",
+       "mfrPart": "22194",
+       "description": "Browne - 22194, Food Pan Insert, 1/9 Size, 4\" Deep",
+       "bin": "100-13-15-1-02"
+      }
+     ],
+     "station": "KETCHUP",
+     "stockSize": "S-13300"
+    },
+    {
+     "token": "214618-B02",
+     "boxNumber": 2,
+     "weightLb": 5,
+     "items": [
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80820484",
+       "mfrPart": "10360",
+       "description": "Tucker BurnGuard - Apron, 36\", Nomex Fiber",
+       "bin": "100-13-01-2-03"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80807359",
+       "mfrPart": "40529",
+       "description": "Rabco - 40529, Brush Nylon 2.5\"",
+       "bin": "100-13-08-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80807518",
+       "mfrPart": "4054200",
+       "description": "Sparta - 4054200, Scrub Brush, 8\" Nylon Bristles, White",
+       "bin": "100-13-18-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80800416",
+       "mfrPart": "3455",
+       "description": "Globe - 3455, Plunger, HD",
+       "bin": "100-33-13-1-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80814240",
+       "mfrPart": "3CA-L-BB",
+       "description": "Syr - 3CA-L-BB Large Agitator Mop Blue",
+       "bin": "100-13-03-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812137",
+       "mfrPart": "940165",
+       "description": "Syr Angle Broom Blue",
+       "bin": "100-13-16-2-01"
+      }
+     ],
+     "station": "OIL FILTERING / CLEANING",
+     "stockSize": "S-21031"
+    },
+    {
+     "token": "214618-B03",
+     "boxNumber": 3,
+     "weightLb": 3,
+     "items": [
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80819137",
+       "mfrPart": "571922",
+       "description": "Browne - 571922, Skimmer, Fine Mesh, Square, 6.5\" x 6.5\"",
+       "bin": "100-12-16-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80814240",
+       "mfrPart": "3CA-L-BB",
+       "description": "Syr - 3CA-L-BB Large Agitator Mop Blue",
+       "bin": "100-13-03-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812135",
+       "mfrPart": "994258",
+       "description": "Syr Mst Cleaning Frame Blk",
+       "bin": "100-13-16-3-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812137",
+       "mfrPart": "940165",
+       "description": "Syr Angle Broom Blue",
+       "bin": "100-13-16-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80810703",
+       "mfrPart": "3031",
+       "description": "Globe - 3031, Lobby Dustpan",
+       "bin": "100-13-13-1-01"
+      }
+     ],
+     "station": "OIL FILTERING / CLEANING",
+     "stockSize": "S-21031"
+    },
+    {
+     "token": "214618-B04",
+     "boxNumber": 4,
+     "weightLb": 3,
+     "items": [
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80801901",
+       "mfrPart": "6797R",
+       "description": "Grainger - 6797R, Showa, Gloves, Chemical-Resist & Heat-Resist, Size 10, Black (Pair)",
+       "bin": "100-13-07-2-03"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80807493",
+       "mfrPart": "94443",
+       "description": "Tucker - 94443 Cut Resistant Glove, Medium, 10 Gauge, Green",
+       "bin": "100-13-08-3-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80814241",
+       "mfrPart": "3CA-L-RR",
+       "description": "Syr - 3CA-L-RR Large Agitator Mop, Red",
+       "bin": "100-13-03-2-03"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812138",
+       "mfrPart": "998626",
+       "description": "Syr - Scrator Brush Blue",
+       "bin": "100-13-16-4-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812144",
+       "mfrPart": "992674",
+       "description": "Syr Rack Broom Holder 2 Prong",
+       "bin": "100-13-16-3-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80868830",
+       "mfrPart": "40000EC14",
+       "description": "Sparta - 40000EC14, Bottle Brush, 12\", Blue",
+       "bin": "100-33-13-5-01"
+      }
+     ],
+     "station": "OIL FILTERING / CLEANING",
+     "stockSize": "S-21031"
+    },
+    {
+     "token": "214618-B05",
+     "boxNumber": 5,
+     "weightLb": 8,
+     "items": [
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80820486",
+       "mfrPart": "05150",
+       "description": "Tucker - Oven Mitt, 15\", Nomex",
+       "bin": "100-13-16-4-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80831093",
+       "mfrPart": "MAG 7251",
+       "description": "Rabco - MAG7251, Pitcher S/S 50oz",
+       "bin": "100-12-06-2-06"
+      },
+      {
+       "qty": 3,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80868811",
+       "mfrPart": "3452",
+       "description": "Globe - 3452 Toilet Brush & Caddy Set, 16\" 3452 1/1EA",
+       "bin": "100-20-16-4-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80814241",
+       "mfrPart": "3CA-L-RR",
+       "description": "Syr - 3CA-L-RR Large Agitator Mop, Red",
+       "bin": "100-13-03-2-03"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812148",
+       "mfrPart": "994227",
+       "description": "Syr - Grey Mst Head",
+       "bin": "100-13-16-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812144",
+       "mfrPart": "992674",
+       "description": "Syr Rack Broom Holder 2 Prong",
+       "bin": "100-13-16-3-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812152",
+       "mfrPart": "992665",
+       "description": "Syr - Bathroom Caddy",
+       "bin": "100-13-16-4-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812451",
+       "mfrPart": "74799-SF",
+       "description": "Face Shield Protective",
+       "bin": "100-14-14-2-06"
+      }
+     ],
+     "station": "OIL FILTERING / CLEANING",
+     "stockSize": "S-21031"
+    },
+    {
+     "token": "214618-B06",
+     "boxNumber": 6,
+     "weightLb": 8,
+     "items": [
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80820486",
+       "mfrPart": "05150",
+       "description": "Tucker - Oven Mitt, 15\", Nomex",
+       "bin": "100-13-16-4-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80801901",
+       "mfrPart": "6797R",
+       "description": "Grainger - 6797R, Showa, Gloves, Chemical-Resist & Heat-Resist, Size 10, Black (Pair)",
+       "bin": "100-13-07-2-03"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812136",
+       "mfrPart": "994228",
+       "description": "Syr Multi Surface Pad White",
+       "bin": "100-13-16-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812139",
+       "mfrPart": "930068",
+       "description": "Syr - 930068, Grout Brush, Blue",
+       "bin": "100-13-16-3-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80869186",
+       "mfrPart": "BRP-210WL-RD",
+       "hold": [
+        "SUBSTITUTE",
+        "Substitute - for SYR 80812858 pot brush on A&W list - confirm"
+       ],
+       "description": "Spectra - BRP-210WL-RD, 20\" Long Handle Pot Brush, Red",
+       "bin": "100-13-18-1-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80868830",
+       "mfrPart": "40000EC14",
+       "description": "Sparta - 40000EC14, Bottle Brush, 12\", Blue",
+       "bin": "100-33-13-5-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812152",
+       "mfrPart": "992665",
+       "description": "Syr - Bathroom Caddy",
+       "bin": "100-13-16-4-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812451",
+       "mfrPart": "74799-SF",
+       "description": "Face Shield Protective",
+       "bin": "100-14-14-2-06"
+      }
+     ],
+     "station": "OIL FILTERING / CLEANING",
+     "stockSize": "S-21031"
+    },
+    {
+     "token": "214618-B07",
+     "boxNumber": 7,
+     "weightLb": 9,
+     "items": [
+      {
+       "qty": 4,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80826962",
+       "mfrPart": "90323",
+       "description": "Vollrath - 90323, Steam Table Pan, 1/3 Size, 2-1/2\" Deep, Perforated, S/S",
+       "bin": "100-13-09-3-05"
+      },
+      {
+       "qty": 3,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80806198",
+       "mfrPart": "LK200W",
+       "description": "Rabco - LK200W, Knife Lettuce 12\" Long",
+       "bin": "100-13-06-2-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80808357",
+       "mfrPart": "5 HOLES",
+       "description": "Waterl - 5 HOLES Ladle W/ 5 Holes 0.50 Oz",
+       "bin": "100-13-06-4-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80808934",
+       "mfrPart": "MCP-4P",
+       "hold": [
+        "SHORT",
+        "SHORT (on hand 1, need 2)"
+       ],
+       "description": "Winco - MCP-4P, Measuring Cup, 4 pc Set, S/S",
+       "bin": "100-13-01-3-01"
+      }
+     ],
+     "station": "BURGER PREP",
+     "stockSize": "S-13300"
+    },
+    {
+     "token": "214618-B08",
+     "boxNumber": 8,
+     "weightLb": 2,
+     "items": [
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80829312",
+       "mfrPart": "22122",
+       "description": "Browne - 22122, Insert 1/2 Size 2.5\" Deep 22 Gauge",
+       "bin": "100-13-13-3-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80826955",
+       "mfrPart": "20228",
+       "description": "Vollrath - Wire Grate, 1/2 Size, Stainless Steel",
+       "bin": "100-21-19-2-01"
+      }
+     ],
+     "station": "CHICKEN STRIP PREP",
+     "stockSize": "S-13300"
+    },
+    {
+     "token": "214618-B09",
+     "boxNumber": 9,
+     "weightLb": 14,
+     "items": [
+      {
+       "qty": 4,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80828627",
+       "mfrPart": "DRG-10",
+       "description": "Winco - DRG-10, Dredger, 10 oz, with Handle, S/S",
+       "bin": "100-13-01-2-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80826956",
+       "mfrPart": "20028",
+       "description": "Vollrath - 20028, Wire Grate, Full Size, S/S",
+       "bin": "100-13-07-2-04"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80803429",
+       "mfrPart": "200MCCW135",
+       "description": "Cambro - 200MCCW135, Camwear Measuring Cup, 2qt, Clear",
+       "bin": "100-13-09-2-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80802273",
+       "mfrPart": "571214",
+       "description": "Browne - 571214, Piano Whip, 14\", S/S",
+       "bin": "100-13-12-1-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80814323",
+       "mfrPart": "ORS-1 (A&W)",
+       "description": "Onion Ring Sieve Custom For A&W",
+       "bin": "100-13-07-1-02"
+      }
+     ],
+     "station": "ONION RING PREP",
+     "stockSize": "S-21031"
+    },
+    {
+     "token": "214618-B10",
+     "boxNumber": 10,
+     "weightLb": 24,
+     "items": [
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80803865",
+       "mfrPart": "SCP6CW135",
+       "description": "Cambro - SCP6CW135, Scoop 6oz",
+       "bin": "100-13-12-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80830682",
+       "mfrPart": "599SC",
+       "description": "Bios - 599SC Scale Digital/Analog 11lbs / 0.5kg - 599SC",
+       "bin": "100-22-07-1-03"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80811837",
+       "mfrPart": "3672",
+       "description": "Vollrath - 3672 Fry Scoop, Dual Handles, Widened Exit Spout",
+       "bin": "100-13-05-3-08"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80823255",
+       "mfrPart": "86100-122",
+       "description": "Canada Cutlery - 86100-122, Turner, 4\", White Handle",
+       "bin": "100-13-12-4-01"
+      },
+      {
+       "qty": 9,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80811299",
+       "mfrPart": "CUSTOM",
+       "description": "Browne - Custom, Squeeze Bottle Water 12 Oz",
+       "bin": "100-75-01-1-01"
+      },
+      {
+       "qty": 12,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80812906",
+       "mfrPart": "57801700",
+       "description": "Browne - 57801700, Squeeze Bottle, 16 oz, Wide mouth, Clear",
+       "bin": "100-11-04-1-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80810667",
+       "mfrPart": "LDI-4",
+       "description": "Winco - LDI-4, Ladle, 4 oz, One-Piece, S/S",
+       "bin": "100-13-09-2-02"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80801543",
+       "mfrPart": "574951",
+       "description": "Browne - 574951, Mixing Bowl, 1.5 qt, S/S",
+       "bin": "100-23-07-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80807487",
+       "mfrPart": "88101-090",
+       "description": "Cancut - 88101-090 Paring Knife Str Egde 3.5\"",
+       "bin": "100-13-10-3-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80807488",
+       "mfrPart": "88133-160",
+       "description": "Cancut - 88133-160 Utility Knife 6\"",
+       "bin": "100-13-08-3-01"
+      },
+      {
+       "qty": 3,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80807489",
+       "mfrPart": "88430-200",
+       "description": "Canada Cutlery - 88430-200 Bread Knife, 8\", Scalloped",
+       "bin": "100-13-12-3-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80811085",
+       "mfrPart": "CBN-1218WT",
+       "description": "Winco - Cutting Board, 12\" x 18\", White",
+       "bin": "100-12-06-2-04"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80811086",
+       "mfrPart": "CBN-1218YL",
+       "description": "Winco - CBN-1218YL, Cutting Board, Yellow, 12\" x 18\"",
+       "bin": "100-12-04-2-01"
+      },
+      {
+       "qty": 13,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80831144",
+       "mfrPart": "1070",
+       "description": "Globe - Scraper, 9.5\", Rubber, White",
+       "bin": "100-14-10-2-01"
+      },
+      {
+       "qty": 3,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80823259",
+       "mfrPart": "86121-202",
+       "description": "Canada Cutlery - Egg Turner, 8\", White Handle",
+       "bin": "100-13-12-5-01"
+      },
+      {
+       "qty": 3,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80823107",
+       "mfrPart": "S170",
+       "description": "Rabco - S170, Dexter - Butter Spreader",
+       "bin": "100-13-12-3-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80824299",
+       "mfrPart": "47403",
+       "description": "Vollrath - 47403, Disher, 0.47 oz, Squeeze Handle, Plum",
+       "bin": "100-13-08-1-01"
+      },
+      {
+       "qty": 8,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80810811",
+       "mfrPart": "335-01-1",
+       "description": "Copeland - Refrigerator / Freezer Thermometer, -40\u00b0C to 25\u00b0C",
+       "bin": "100-13-09-2-06"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80813174",
+       "mfrPart": "11960PE02",
+       "description": "Rabco - 11960PE02, Container Square White 2qt",
+       "bin": "100-27-04-3-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80822976",
+       "mfrPart": "252-OT",
+       "description": "Prince Castle - Fry Scoop, Narrow, Right Handle",
+       "bin": "100-13-03-1-02"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80868094",
+       "mfrPart": "PTW-8",
+       "description": "Winco - PTW-8 Tortilla Warmer, 8-1/2\"Dia, Red",
+       "bin": "100-13-01-3-08"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80823286",
+       "mfrPart": "2750",
+       "description": "Browne - 2750, Serving Spoon Solid, 11\"",
+       "bin": "100-13-10-2-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80827544",
+       "mfrPart": "43053",
+       "description": "Omcan - 8\" Narrow Plastic Bucket Opener",
+       "bin": "100-13-06-1-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80810801",
+       "mfrPart": "DFP450W-0-8",
+       "description": "Copeland - Thermometer, -40/450F, Waterproof",
+       "bin": "100-12-13-2-04"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80813962",
+       "mfrPart": "363TC",
+       "description": "Tablecraft - 63mm WideMouth, Wide Tip, Natural",
+       "bin": "100-13-03-1-01"
+      }
+     ],
+     "station": "MISCELLANEOUS KITCHEN",
+     "stockSize": "S-21031"
+    },
+    {
+     "token": "214618-B11",
+     "boxNumber": 11,
+     "weightLb": 2,
+     "items": [
+      {
+       "qty": 15,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80819419",
+       "mfrPart": "57527",
+       "description": "Browne - 57527, Utility Tong, 9.5\", S/S",
+       "bin": "100-13-12-5-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80868171",
+       "mfrPart": "502810",
+       "description": "Browne - 502810, Windsor Salad Fork, 6-3/10\", Stainless Steel",
+       "bin": "100-25-18-2-01"
+      },
+      {
+       "qty": 1,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80807487",
+       "mfrPart": "88101-090",
+       "description": "Cancut - 88101-090 Paring Knife Str Egde 3.5\"",
+       "bin": "100-13-10-3-01"
+      },
+      {
+       "qty": 3,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80804610",
+       "mfrPart": "950-1",
+       "description": "Tomato Coring Tool",
+       "bin": "100-13-10-3-01"
+      },
+      {
+       "qty": 7,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80831144",
+       "mfrPart": "1070",
+       "description": "Globe - Scraper, 9.5\", Rubber, White",
+       "bin": "100-14-10-2-01"
+      },
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80806264",
+       "mfrPart": "82717",
+       "description": "Serve Ladle 1 Oz 4\" Handle",
+       "bin": "100-13-10-2-01"
+      }
+     ],
+     "station": "MISCELLANEOUS KITCHEN",
+     "stockSize": "S-25347"
+    },
+    {
+     "token": "214618-B12",
+     "boxNumber": 12,
+     "weightLb": 1,
+     "items": [
+      {
+       "qty": 2,
+       "section": 4,
+       "stationCode": "SMISC",
+       "sku": "80829271",
+       "mfrPart": "DUCK 736415",
+       "description": "Shelf Liner, 20\" Wide x 6' Length, Black",
+       "bin": "100-13-09-3-03"
+      }
+     ],
+     "station": "SERVERY SMALLWARES",
+     "stockSize": "S-19871"
+    }
+   ],
+   "weightLb": 188
+  },
+  {
+   "token": "214618-SKID2",
+   "skidNumber": 2,
+   "size": "48x40",
+   "own": [
+    {
+     "qty": 2,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80826855",
+     "mfrPart": "FG356988GRAY",
+     "description": "Rubbermaid - FG356988GRAY, Square Garbage Container, 23 Gal, Grey",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-11-10-1-01"
+    },
+    {
+     "qty": 5,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80810705",
+     "mfrPart": "9756BLA",
+     "description": "Globe - 9756BLA, Waste Basket, 26 L (28 qt), Black",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-12-17-1-02"
+    },
+    {
+     "qty": 2,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80800979",
+     "mfrPart": "940913",
+     "description": "Syr - 940913, Mop Bucket, Black",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-11-13-1-01"
+    },
+    {
+     "qty": 2,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80800980",
+     "mfrPart": "940305",
+     "description": "Syr - 940305, Mop Wringer, Black / Orange",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-11-13-1-02"
+    },
+    {
+     "qty": 1,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80812153",
+     "mfrPart": "920045",
+     "description": "Syr - 920045, Interchange Handle, 36\", Black",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-13-07-3-08"
+    },
+    {
+     "qty": 2,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80800984",
+     "mfrPart": "920040",
+     "description": "SYR - 920040, Interchangable Handle, 54\", Black",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-12-02-2-06"
+    },
+    {
+     "qty": 1,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80812142",
+     "mfrPart": "947880/ S0204294",
+     "description": "Syr Spill Kit Complete",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-14-07-3-02"
+    },
+    {
+     "qty": 1,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80812143",
+     "mfrPart": "500903",
+     "description": "Syr - Rapid Response Kit",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-12-01-1-02"
+    },
+    {
+     "qty": 2,
+     "section": 4,
+     "stationCode": "SMISC",
+     "sku": "80812145",
+     "mfrPart": "993057-NP",
+     "description": "Syr - 993057-NP, Wet Floor Sign, English / French",
+     "station": "OIL FILTERING / CLEANING",
+     "bin": "100-12-09-1-02"
+    },
+    {
+     "qty": 3,
+     "section": 999,
+     "stationCode": "CHECK",
+     "sku": "80828240",
+     "mfrPart": "1040HH",
+     "description": "Globe - 1040HH, Insert 1/2 Size, High Heat, Beige, 2.5\" Deep",
+     "station": "GRILL STARTUP KIT",
+     "bin": "100-14-10-1-01",
+     "hold": [
+      "NOT_ON_PO",
+      "Not on A&W PO - confirm before shipping"
+     ]
+    }
+   ],
+   "boxes": [
+    {
+     "token": "214618-B13",
+     "boxNumber": 13,
+     "weightLb": 12,
+     "items": [
+      {
+       "qty": 1,
+       "section": 5,
+       "stationCode": "S154-2",
+       "sku": "80810329",
+       "mfrPart": "502814",
+       "description": "Browne - 502814, Iced Tea Spoon, Windsor, Stainless Steel (Pack of 12)",
+       "bin": "100-12-18-2-03"
+      },
+      {
+       "qty": 1,
+       "section": 5,
+       "stationCode": "S154-2",
+       "sku": "80813957",
+       "mfrPart": "154430",
+       "description": "Franke - Coffee Cleaning Tablets",
+       "bin": "100-14-04-2-05"
+      },
+      {
+       "qty": 1,
+       "section": 5,
+       "stationCode": "S154-2",
+       "sku": "80811756",
+       "mfrPart": "P-585",
+       "description": "Bottle Rack Monin 4 Bottle",
+       "bin": "100-12-15-1-02"
+      },
+      {
+       "qty": 3,
+       "section": 5,
+       "stationCode": "S154-2",
+       "sku": "80828494",
+       "mfrPart": "B09SHBQL11",
+       "description": "Milk Frothing Pitcher, 20 oz",
+       "bin": "100-13-07-2-02"
+      },
+      {
+       "qty": 1,
+       "section": 5,
+       "stationCode": "S154-2",
+       "sku": "80813283",
+       "mfrPart": "P240",
+       "description": "Monin - P240, Syrup Pump for 1L Plastic Bottle, Dispenses 1/4 oz",
+       "bin": "100-13-05-3-02"
+      }
+     ],
+     "station": "BREW BAR - FRANKE ONLY",
+     "stockSize": "S-21031"
+    },
+    {
+     "token": "214618-B14",
+     "boxNumber": 14,
+     "weightLb": 10,
+     "items": [
+      {
+       "qty": 1,
+       "section": 5,
+       "stationCode": "S154-2",
+       "sku": "80813958",
+       "mfrPart": "154450",
+       "description": "Franke - Milk Cleaning Cartridge",
+       "bin": "100-14-04-1-01"
+      },
+      {
+       "qty": 1,
+       "section": 5,
+       "stationCode": "S154-2",
+       "sku": "80813959",
+       "mfrPart": "154400",
+       "description": "Franke - Milk Cleaner with Dosing",
+       "bin": "100-14-04-1-02"
+      },
+      {
+       "qty": 2,
+       "section": 5,
+       "stationCode": "S154-2",
+       "sku": "80813283",
+       "mfrPart": "P240",
+       "description": "Monin - P240, Syrup Pump for 1L Plastic Bottle, Dispenses 1/4 oz",
+       "bin": "100-13-05-3-02"
+      }
+     ],
+     "station": "BREW BAR - FRANKE ONLY",
+     "stockSize": "S-13300"
+    },
+    {
+     "token": "214618-B15",
+     "boxNumber": 15,
+     "weightLb": 4,
+     "items": [
+      {
+       "qty": 1,
+       "section": 6,
+       "stationCode": "K934",
+       "sku": "80828580",
+       "mfrPart": "92020",
+       "description": "Copeland - Cooper, Multi-Function Thermometer, Kit 92020",
+       "bin": "100-11-09-2-02"
+      }
+     ],
+     "station": "FOOD SAFETY THERMOMETER",
+     "stockSize": "S-13300"
+    },
+    {
+     "token": "214618-B16",
+     "boxNumber": 16,
+     "weightLb": 3,
+     "items": [
+      {
+       "qty": 1,
+       "section": 999,
+       "stationCode": "CHECK",
+       "sku": "80826954",
+       "mfrPart": "20328",
+       "description": "Vollrath - Wire Grate, 1/3 Size, Stainless Steel",
+       "bin": "100-23-19-2-01",
+       "hold": [
+        "NOT_ON_PO",
+        "Not on A&W PO - confirm before shipping"
+       ]
+      },
+      {
+       "qty": 2,
+       "section": 999,
+       "stationCode": "CHECK",
+       "sku": "80838899",
+       "mfrPart": "33814",
+       "description": "Lamson - 33814, Turner, 4.5\" x 4.5\", Black",
+       "bin": "100-13-12-5-01",
+       "hold": [
+        "NOT_ON_PO",
+        "Not on A&W PO - confirm before shipping"
+       ]
+      },
+      {
+       "qty": 1,
+       "section": 999,
+       "stationCode": "CHECK",
+       "sku": "80823244",
+       "mfrPart": "14235 KAW",
+       "description": "Cooper Case For Thermocoupler",
+       "bin": "100-13-05-3-05",
+       "hold": [
+        "NOT_ON_PO",
+        "Not on A&W PO - confirm before shipping"
+       ]
+      },
+      {
+       "qty": 1,
+       "section": 999,
+       "stationCode": "CHECK",
+       "sku": "80821063",
+       "mfrPart": "35100-KAW",
+       "description": "Thermocouple Nsf -99/999 F/C",
+       "bin": "100-13-08-3-01",
+       "hold": [
+        "NOT_ON_PO",
+        "Not on A&W PO - confirm before shipping"
+       ]
+      },
+      {
+       "qty": 1,
+       "section": 999,
+       "stationCode": "CHECK",
+       "sku": "80820557",
+       "mfrPart": "50014-KAW",
+       "description": "50014-Kaw A&W Surface Griddle Probe Weighted",
+       "bin": "100-13-06-2-01",
+       "hold": [
+        "NOT_ON_PO",
+        "Not on A&W PO - confirm before shipping"
+       ]
+      },
+      {
+       "qty": 1,
+       "section": 999,
+       "stationCode": "CHECK",
+       "sku": "80800198",
+       "mfrPart": "50209-KAW",
+       "description": "50209-Kaw Microneedle Probe With Coil Cord",
+       "bin": "100-13-06-2-01",
+       "hold": [
+        "NOT_ON_PO",
+        "Not on A&W PO - confirm before shipping"
+       ]
+      },
+      {
+       "qty": 1,
+       "section": 999,
+       "stationCode": "CHECK",
+       "sku": "80800197",
+       "mfrPart": "50306-KAW",
+       "description": "50306-KAW Oven Probe With Clip",
+       "bin": "100-13-06-2-01",
+       "hold": [
+        "NOT_ON_PO",
+        "Not on A&W PO - confirm before shipping"
+       ]
+      }
+     ],
+     "station": "GRILL STARTUP KIT",
+     "stockSize": "S-13300"
+    }
+   ],
+   "weightLb": 119
+  }
+ ]
+}

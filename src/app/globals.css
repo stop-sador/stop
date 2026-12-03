@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-slate-stop: #14171a;
+  --color-red-stop: #d9232e;
+}
